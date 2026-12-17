@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:53:13+00:00",
+ "generated_at": "2026-12-17T17:55:33+00:00",
  "source_links": {
   "nufintech": "https://github.com/northwesternfintech/2027QuantInternships",
   "simplify": "https://github.com/SimplifyJobs/Summer2027-Internships",
@@ -25,12 +25,12 @@
   "us_only": true
  },
  "counts": {
-  "total": 2102,
-  "events": 100,
-  "with_deadline": 20,
-  "new": 164,
-  "watchlist": 206,
-  "new_this_run": 27
+  "total": 2111,
+  "events": 94,
+  "with_deadline": 17,
+  "new": 114,
+  "watchlist": 201,
+  "new_this_run": 22
  },
  "first_run": false,
  "sources": {
@@ -38,31 +38,31 @@
    "ok": true,
    "count": 71,
    "error": null,
-   "secs": 0.2
+   "secs": 0.3
   },
   "simplify": {
    "ok": true,
-   "count": 2576,
+   "count": 2618,
    "error": null,
    "secs": 0.4
   },
   "vansh": {
    "ok": true,
-   "count": 1398,
+   "count": 1397,
    "error": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   "speedyapply": {
    "ok": true,
-   "count": 285,
+   "count": 282,
    "error": null,
-   "secs": 1.4
+   "secs": 1.3
   },
   "greenhouse": {
    "ok": true,
    "count": 117,
    "error": null,
-   "secs": 2.3
+   "secs": 2.4
   },
   "janestreet": {
    "ok": null,
@@ -73,7 +73,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "secs": 30.1
+   "secs": 37.4
   },
   "lever": {
    "ok": null,
@@ -88,47 +88,47 @@
   },
   "workday": {
    "ok": true,
-   "count": 0,
+   "count": 18,
    "error": "NVIDIA 'intern': HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.co; NVIDIA 'Ignite': HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.co",
-   "secs": 0.1
+   "secs": 5.3
   },
   "microsoft": {
    "ok": true,
    "count": 0,
    "error": "microsoft 'intern' p1: SSLError HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max ret; microsoft 'explore intern' p1: SSLError HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max ret; microsoft 'research intern' p1: SSLError HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max ret",
-   "secs": 0.1
+   "secs": 0.0
   },
   "pages": {
    "ok": true,
-   "count": 10,
+   "count": 0,
    "error": "Google: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://www.google.com/ab; Google: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://www.google.com/ab; Google: HTTPError 403 Client Error: Forbidden for url: https://r.jina.ai/https://www.google.com/ab",
-   "secs": 67.9
+   "secs": 39.4
   },
   "events": {
    "ok": true,
-   "count": 89,
+   "count": 71,
    "error": null,
-   "secs": 118.1
+   "secs": 116.3
   },
   "underclassmen": {
    "ok": true,
    "count": 64,
    "error": null,
-   "secs": 0.5
+   "secs": 0.8
   },
   "agentreach": {
    "ok": true,
-   "count": 31,
+   "count": 33,
    "error": null,
-   "secs": 14.8
+   "secs": 15.4
   }
  },
  "watchlist": [
   {
    "name": "Citadel",
    "group": "quant",
-   "count": 6,
-   "events": 9,
+   "count": 4,
+   "events": 7,
    "website": "https://www.citadel.com/careers/open-opportunities/students/internships/",
    "note": "The hedge fund side of Ken Griffin's Citadel. The quants are mostly on the Global Quantitative Strategies team (GQS). Citadel tends to be fairly school-selective."
   },
@@ -136,7 +136,7 @@
    "name": "Citadel Securities",
    "group": "quant",
    "count": 4,
-   "events": 9,
+   "events": 5,
    "website": "https://www.citadelsecurities.com/careers/students/internships/",
    "note": "The market making arm of Citadel. The general perception is that the culture tends to be better at Citadel Securities vs Citadel LLC."
   },
@@ -183,7 +183,7 @@
   {
    "name": "Meta",
    "group": "tech",
-   "count": 14,
+   "count": 13,
    "events": 4,
    "website": null,
    "note": null
@@ -207,7 +207,7 @@
   {
    "name": "NVIDIA",
    "group": "tech",
-   "count": 20,
+   "count": 24,
    "events": 7,
    "website": null,
    "note": null
@@ -353,72 +353,6 @@
    "pay": null,
    "note": "YC funds four batches a year (Winter, Spring, Summer, Fall); standard deal is $500k. Fall 2026's on-time deadline was July 27; the next batch's deadline is read from this page each run.",
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "79d46ee07244",
-   "company": "Citadel",
-   "title": "The Software Engineering Forum",
-   "locations": [],
-   "url": "https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/",
-   "sources": [
-    "events:Citadel"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": "2027-03-05",
-   "deadline_source": "posting",
-   "kind": "event",
-   "status": "open",
-   "event_type": "program",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-20T07:16:43.445380+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "b61dd8a228a7",
-   "company": "Citadel Securities",
-   "title": "The Software Engineering Forum",
-   "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-software-engineering-forum/",
-   "sources": [
-    "events:Citadel Securities"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": "2027-03-05",
-   "deadline_source": "posting",
-   "kind": "event",
-   "status": "open",
-   "event_type": "program",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel Securities",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-21T19:16:06.897094+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -604,6 +538,303 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "86970f0b9c21",
+   "company": "NinjaHoldings",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-26T21:32:33.832979+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "88ce19a0cec3",
+   "company": "GreenLancer",
+   "title": "Software Engineer Intern - Summer 2027 Internship",
+   "locations": [
+    "Detroit, MI"
+   ],
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "63b33fba774b",
+   "company": "Steelhead Technologies",
+   "title": "Software Engineer Co-op",
+   "locations": [
+    "Calumet, MI"
+   ],
+   "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "a8c97e9291bb",
+   "company": "State Street",
+   "title": "Product Intern - Data Intelligence",
+   "locations": [
+    "Boston, MA"
+   ],
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
+   "sources": [
+    "simplify"
+   ],
+   "role": "Other",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "18b72b112b54",
+   "company": "Camping World",
+   "title": "Junior AI Engineer Intern",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
+   "sources": [
+    "simplify"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "68ac839a5483",
+   "company": "Honeywell",
+   "title": "Full Stack Software Engineer Co-op",
+   "locations": [
+    "Atlanta, GA"
+   ],
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "99de09cb23e8",
+   "company": "Global Partners",
+   "title": "Data Engineer Intern",
+   "locations": [
+    "Newton, MA"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "420d34653ccb",
+   "company": "Clario",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Menlo Park, CA"
+   ],
+   "url": "https://go.vansh.nyc/23x",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
    "is_new": true,
    "deadline_passed": false
   },
@@ -1096,41 +1327,6 @@
    "deadline_passed": false
   },
   {
-   "id": "4b81fb9ee7e2",
-   "company": "Meta",
-   "title": "Robotics Intern",
-   "locations": [
-    "Menlo Park, CA"
-   ],
-   "url": "https://www.metacareers.com/jobs/1019098644606906",
-   "sources": [
-    "simplify"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Meta",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
    "id": "fccfdf4c8003",
    "company": "Alexion",
    "title": "Statistical Programming Intern",
@@ -1241,287 +1437,6 @@
    "watch_group": null,
    "us": "US",
    "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "ebc43aeafe00",
-   "company": "NVIDIA",
-   "title": "Developer Relations Intern - Physical AI - Summer 2027",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "ML",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "NVIDIA",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$62/hr",
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "712d0243e63a",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - AI Platform - Autonomy - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/37339/job",
-   "sources": [
-    "speedyapply:swe",
-    "vansh"
-   ],
-   "role": "ML",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-21T07:09:11.487446+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "77baa6f406e2",
-   "company": "CoBot",
-   "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://go.vansh.nyc/226",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "undergrad",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "b9be062c52eb",
-   "company": "CoBot",
-   "title": "SWE Intern, Autonomy - Rising Senior",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://go.vansh.nyc/227",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "126df914620d",
-   "company": "CoBot",
-   "title": "SWE Intern, Autonomy",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://go.vansh.nyc/228",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "6ffbe4675e69",
-   "company": "Mouser",
-   "title": "ERP Software Engineer Intern",
-   "locations": [
-    "Mansfield, TX"
-   ],
-   "url": "https://go.vansh.nyc/22A",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "96b03dc7ce13",
-   "company": "B. Braun Group",
-   "title": "Software Engineering Intern, Active Devices Pump",
-   "locations": [
-    "Allentown, PA"
-   ],
-   "url": "https://go.vansh.nyc/22E",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "c2db634c5304",
-   "company": "Nightwing",
-   "title": "Software Developer Co-op",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "url": "https://go.vansh.nyc/22H",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "U.S. Citizenship is Required",
    "pay": null,
    "note": null,
    "first_seen": "2026-12-16T21:04:33.253857+00:00",
@@ -1905,6 +1820,181 @@
    "deadline_passed": false
   },
   {
+   "id": "77baa6f406e2",
+   "company": "CoBot",
+   "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://go.vansh.nyc/226",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "undergrad",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-16T05:57:27.988308+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "b9be062c52eb",
+   "company": "CoBot",
+   "title": "SWE Intern, Autonomy - Rising Senior",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://go.vansh.nyc/227",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-16T05:57:27.988308+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "126df914620d",
+   "company": "CoBot",
+   "title": "SWE Intern, Autonomy",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://go.vansh.nyc/228",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-16T05:57:27.988308+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "96b03dc7ce13",
+   "company": "B. Braun Group",
+   "title": "Software Engineering Intern, Active Devices Pump",
+   "locations": [
+    "Allentown, PA"
+   ],
+   "url": "https://go.vansh.nyc/22E",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-16T21:04:33.253857+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "c2db634c5304",
+   "company": "Nightwing",
+   "title": "Software Developer Co-op",
+   "locations": [
+    "Huntsville, AL"
+   ],
+   "url": "https://go.vansh.nyc/22H",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "U.S. Citizenship is Required",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-16T21:04:33.253857+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "7d356e59854e",
    "company": "Microsoft",
    "title": "Security Research Intern, SPEAR Team",
@@ -1971,6 +2061,111 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "96bb144b8241",
+   "company": "NVIDIA",
+   "title": "AI Factory Digital Twin Intern - Summer 2027",
+   "locations": [
+    "Remote - Santa Clara, CA"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587",
+   "sources": [
+    "speedyapply:ai"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "NVIDIA",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$62/hr",
+   "note": "2 more location(s) on the posting",
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "856c33994e50",
+   "company": "Matrix Absence Management",
+   "title": "Software Engineering Co-op",
+   "locations": [
+    "Philadelphia, PA"
+   ],
+   "url": "https://go.vansh.nyc/23H",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "62226135b655",
+   "company": "Taleo Social Sourcing",
+   "title": "Software Development Intern",
+   "locations": [
+    "Omaha, NE"
+   ],
+   "url": "https://go.vansh.nyc/23L",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-16",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
    "is_new": true,
    "deadline_passed": false
   },
@@ -2045,7 +2240,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -2080,7 +2275,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -2115,7 +2310,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -2150,45 +2345,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "788b220208da",
-   "company": "Unisys",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Eagan, MN"
-   ],
-   "url": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422",
-   "sources": [
-    "simplify"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-12-15",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -2962,6 +3119,42 @@
    "deadline_passed": false
   },
   {
+   "id": "ebc43aeafe00",
+   "company": "NVIDIA",
+   "title": "Developer Relations Intern - Physical AI - Summer 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
+   "sources": [
+    "speedyapply:swe",
+    "vansh"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-15",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "NVIDIA",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$62/hr",
+   "note": null,
+   "first_seen": "2026-12-16T05:57:27.988308+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "bc0e5c619eb4",
    "company": "Tesla",
    "title": "Software Engineer Intern - SI Infrastructure",
@@ -2996,6 +3189,42 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "712d0243e63a",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - AI Platform - Autonomy - Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/37339/job",
+   "sources": [
+    "speedyapply:swe",
+    "vansh"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-15",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-21T07:09:11.487446+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -3210,41 +3439,6 @@
    "deadline_passed": false
   },
   {
-   "id": "b5609d3d97a7",
-   "company": "Mouser",
-   "title": "Software Development Engineer Intern",
-   "locations": [
-    "Mansfield, TX"
-   ],
-   "url": "https://go.vansh.nyc/22c",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-15",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-16T05:57:27.988308+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
    "id": "96002bf55036",
    "company": "CohnReznick",
    "title": "Back-End Developer Intern",
@@ -3354,6 +3548,45 @@
    "deadline_passed": false
   },
   {
+   "id": "1f7ae71f6704",
+   "company": "WSP",
+   "title": "Intelligent Grid Solutions Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043",
+   "sources": [
+    "simplify"
+   ],
+   "role": "Other",
+   "term": null,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "Associate's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-15",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "c19a6687bd84",
    "company": "Medpace",
    "title": "Data Engineer Intern",
@@ -3387,44 +3620,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "6ce24fb122b2",
-   "company": "Northrop Grumman",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Linthicum Heights, MD"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008",
-   "sources": [
-    "simplify"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-12-14",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3462,7 +3658,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3501,7 +3697,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3577,7 +3773,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3614,7 +3810,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3650,7 +3846,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3685,7 +3881,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3720,7 +3916,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3758,7 +3954,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3795,7 +3991,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3832,7 +4028,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3867,7 +4063,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3905,7 +4101,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3943,7 +4139,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -3980,7 +4176,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4017,7 +4213,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4055,7 +4251,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4093,7 +4289,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4131,7 +4327,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4168,7 +4364,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4205,7 +4401,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4245,7 +4441,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4283,7 +4479,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4318,7 +4514,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4356,6 +4552,46 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "cbaf2f0a9068",
+   "company": "CVS Health",
+   "title": "Data Engineer Intern",
+   "locations": [
+    "Hartford, CT",
+    "NYC",
+    "Woonsocket, RI",
+    "Wellesley, MA"
+   ],
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-14",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
    "is_new": true,
    "deadline_passed": false
   },
@@ -4393,7 +4629,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4428,7 +4664,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4464,7 +4700,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4499,7 +4735,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4537,7 +4773,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4573,7 +4809,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4610,7 +4846,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4648,7 +4884,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4692,7 +4928,7 @@
    "pay": "$67/hr",
    "note": "3 more location(s) on the posting",
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4762,7 +4998,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4800,7 +5036,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4835,7 +5071,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4870,7 +5106,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4905,7 +5141,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -4975,46 +5211,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "cbaf2f0a9068",
-   "company": "CVS Health",
-   "title": "Data Engineer Intern",
-   "locations": [
-    "Hartford, CT",
-    "NYC",
-    "Woonsocket, RI",
-    "Wellesley, MA"
-   ],
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
-   "sources": [
-    "simplify"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [
-    "Bachelor's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-12-14",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
    "is_new": true,
    "deadline_passed": false
   },
@@ -5227,7 +5423,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -6316,41 +6512,6 @@
    "deadline_passed": false
   },
   {
-   "id": "1dbe09e2b671",
-   "company": "Salesforce",
-   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-   "locations": [
-    "California, USA"
-   ],
-   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-11",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$54/hr",
-   "note": "2 more location(s) on the posting",
-   "first_seen": "2026-12-11T05:53:03.946376+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "910418d94789",
    "company": "Seagate Technology",
    "title": "Software Engineering Intern, Edge Engineering Client Software",
@@ -6873,7 +7034,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -7467,6 +7628,41 @@
    "deadline_passed": false
   },
   {
+   "id": "1dbe09e2b671",
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "locations": [
+    "California, USA"
+   ],
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+   "sources": [
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-10",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$54/hr",
+   "note": "2 more location(s) on the posting",
+   "first_seen": "2026-12-11T05:53:03.946376+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "18f331f0d803",
    "company": "UntilLabs",
    "title": "Robotics & Software Intern",
@@ -7709,41 +7905,6 @@
    "watch_group": null,
    "us": "US",
    "sponsorship": "Does Not Offer Sponsorship",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-11T05:53:03.946376+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "ba8f0f70ba1e",
-   "company": "Mouser",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Mansfield, TX"
-   ],
-   "url": "https://go.vansh.nyc/1Xm",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-10",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
    "pay": null,
    "note": null,
    "first_seen": "2026-12-11T05:53:03.946376+00:00",
@@ -8488,7 +8649,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -9011,44 +9172,6 @@
     "Bachelor's",
     "Master's",
     "PhD"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-12-08",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-08T23:33:33.636348+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "21556e2d1779",
-   "company": "Innovative Defense Technologies",
-   "title": "Tactical Software Engineer Intern",
-   "locations": [
-    "Mt Laurel Township, NJ"
-   ],
-   "url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq",
-   "sources": [
-    "simplify"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [
-    "Bachelor's",
-    "Master's"
    ],
    "level": "undergrad",
    "date_posted": "2026-12-08",
@@ -9600,46 +9723,6 @@
    "deadline_passed": false
   },
   {
-   "id": "1a6c7270fc8c",
-   "company": "GEICO",
-   "title": "TDP Software and AI Intern",
-   "locations": [
-    "Palo Alto, CA",
-    "NYC",
-    "Bethesda, MD"
-   ],
-   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
-   "sources": [
-    "simplify"
-   ],
-   "role": "ML",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-12-08",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-09T11:23:47.046276+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "7050d54999d3",
    "company": "The Aerospace Corporation",
    "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
@@ -9995,6 +10078,41 @@
    "deadline_passed": false
   },
   {
+   "id": "c976fa90028b",
+   "company": "The Aerospace Corporation",
+   "title": "Data Engineer Intern",
+   "locations": [
+    "Chantilly, VA"
+   ],
+   "url": "https://go.vansh.nyc/1Vz",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-12-08",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "d8bf22583d23",
    "company": "Teradyne",
    "title": "Software Engineering Co-op",
@@ -10097,41 +10215,6 @@
    "note": null,
    "first_seen": "2026-12-10T03:02:02.592302+00:00",
    "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "c976fa90028b",
-   "company": "The Aerospace Corporation",
-   "title": "Data Engineer Intern",
-   "locations": [
-    "Chantilly, VA"
-   ],
-   "url": "https://go.vansh.nyc/1Vz",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-08",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
-   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -11814,41 +11897,6 @@
    "deadline_passed": false
   },
   {
-   "id": "296854981757",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Vehicle Controls - May/June - December 2027",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-04",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-12-05T07:46:59.743766+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "5468458f82c5",
    "company": "Invitation Homes",
    "title": "Software Engineering Intern",
@@ -12325,8 +12373,7 @@
    ],
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087",
    "sources": [
-    "simplify",
-    "vansh"
+    "simplify"
    ],
    "role": "SWE",
    "term": "Summer 2027",
@@ -12613,6 +12660,46 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-04T13:26:22.019451+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "296854981757",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Vehicle Controls - May/June - December 2027",
+   "locations": [
+    "Irvine, CA",
+    "Palo Alto, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-12-03",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-12-05T07:46:59.743766+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -14614,41 +14701,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "3c0476b703d6",
-   "company": "NVIDIA",
-   "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-12-01",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "NVIDIA",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$62/hr",
-   "note": null,
-   "first_seen": "2026-12-02T10:54:28.926947+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -15818,7 +15870,42 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "3c0476b703d6",
+   "company": "NVIDIA",
+   "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
+   "sources": [
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-30",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "NVIDIA",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$62/hr",
+   "note": null,
+   "first_seen": "2026-12-02T10:54:28.926947+00:00",
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -16173,6 +16260,41 @@
    "deadline_passed": false
   },
   {
+   "id": "613743c21421",
+   "company": "Signet Jewelers",
+   "title": "Developer Intern",
+   "locations": [
+    "Akron, OH"
+   ],
+   "url": "https://go.vansh.nyc/1ME",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-30",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "97f65be4a4f9",
    "company": "Stand Insurance",
    "title": "Applied Science Software Engineering Intern",
@@ -16346,41 +16468,6 @@
    "note": null,
    "first_seen": "2026-12-01T02:04:56.036378+00:00",
    "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "613743c21421",
-   "company": "Signet Jewelers",
-   "title": "Developer Intern",
-   "locations": [
-    "Akron, OH"
-   ],
-   "url": "https://go.vansh.nyc/1ME",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-30",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
-   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -18149,6 +18236,44 @@
    "deadline_passed": false
   },
   {
+   "id": "a245a107607d",
+   "company": "Moderna",
+   "title": "mRNA Design Co-op - mRNA Design Engineering",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": "Winter 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-24",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-28T07:50:04.166404+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "043e2d2b302b",
    "company": "Draper",
    "title": "Simulation Engineer Intern",
@@ -18220,7 +18345,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -19489,7 +19614,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -19526,7 +19651,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -20028,6 +20153,43 @@
    "note": null,
    "first_seen": "2026-11-27T08:34:48.719272+00:00",
    "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "879fa6aec8e4",
+   "company": "HP Inc.",
+   "title": "Personal Systems Engineering Intern",
+   "locations": [
+    "Spring, TX"
+   ],
+   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -22101,6 +22263,44 @@
    "deadline_passed": false
   },
   {
+   "id": "987303994324",
+   "company": "Rivian",
+   "title": "Software Engineer Intern - AI Platform, Autonomy",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us",
+   "sources": [
+    "simplify"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-20",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "261eabfcad0c",
    "company": "Lucid Motors",
    "title": "Embedded Software Intern",
@@ -22516,41 +22716,6 @@
    "deadline_passed": false
   },
   {
-   "id": "7da9c81b42e2",
-   "company": "Microsoft",
-   "title": "Research Intern - Data Center and AI Networking",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-   "sources": [
-    "speedyapply:ai"
-   ],
-   "role": "QR",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-19",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Microsoft",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$52/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-11-27T21:17:12.828601+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "d4af531e25a8",
    "company": "Carnival Corporation",
    "title": "BI Report Developer Intern, Crew Operations",
@@ -22628,41 +22793,6 @@
     "Cincinnati, OH"
    ],
    "url": "https://go.vansh.nyc/1De",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-19",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-20T07:16:43.445380+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "fa54bb64f707",
-   "company": "Lutron",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "Coopersburg, PA"
-   ],
-   "url": "https://go.vansh.nyc/1Df",
    "sources": [
     "vansh"
    ],
@@ -22796,13 +22926,13 @@
    "deadline_passed": false
   },
   {
-   "id": "86970f0b9c21",
-   "company": "NinjaHoldings",
-   "title": "Software Engineer Intern",
+   "id": "62207cef9b28",
+   "company": "Lutron",
+   "title": "Software Engineering Intern",
    "locations": [
-    "Chicago, IL"
+    "Philadelphia, PA"
    ],
-   "url": "https://go.vansh.nyc/1Kg",
+   "url": "https://go.vansh.nyc/1Dg",
    "sources": [
     "vansh"
    ],
@@ -22823,11 +22953,11 @@
    "watch": null,
    "watch_group": null,
    "us": "US",
-   "sponsorship": "Does Not Offer Sponsorship",
+   "sponsorship": "Other",
    "pay": null,
    "note": null,
-   "first_seen": "2026-11-26T21:32:33.832979+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -23359,6 +23489,41 @@
    "deadline_passed": false
   },
   {
+   "id": "7da9c81b42e2",
+   "company": "Microsoft",
+   "title": "Research Intern - Data Center and AI Networking",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
+   "sources": [
+    "speedyapply:ai"
+   ],
+   "role": "QR",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-18",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Microsoft",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$52/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-11-27T21:17:12.828601+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "4918d6257844",
    "company": "State Street",
    "title": "Software Engineering Intern",
@@ -23569,41 +23734,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-25T21:42:26.995427+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "ea0b0ab00e5c",
-   "company": "State Street",
-   "title": "Software Engineer Intern, Integration Services",
-   "locations": [
-    "Quincy, MA"
-   ],
-   "url": "https://go.vansh.nyc/1La",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-18",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-27T21:17:12.828601+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -24432,14 +24562,18 @@
    "locations": [
     "Quincy, MA"
    ],
-   "url": "https://go.vansh.nyc/1Bu",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
    "sources": [
+    "simplify",
     "vansh"
    ],
    "role": "Other",
    "term": null,
-   "degrees": [],
-   "level": "unknown",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
    "date_posted": "2026-11-17",
    "deadline": null,
    "deadline_source": null,
@@ -24530,6 +24664,45 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-18T07:29:35.078039+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "ea0b0ab00e5c",
+   "company": "State Street",
+   "title": "Software Engineer Intern - Integration Services",
+   "locations": [
+    "Quincy, MA"
+   ],
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Winter 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-17",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-27T21:17:12.828601+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -25314,76 +25487,6 @@
    "deadline_passed": false
   },
   {
-   "id": "a52f9a85eb0c",
-   "company": "NetApp",
-   "title": "Software Engineer Intern, Cloud",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://go.vansh.nyc/1zr",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-14",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-14T06:23:36.511629+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "3892e380ea9c",
-   "company": "NetApp",
-   "title": "Software Engineer Intern, Systems",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://go.vansh.nyc/1zs",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-14",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-14T06:23:36.511629+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "c9c70bb182b2",
    "company": "KBR Wyle Services",
    "title": "Image Processing Software Engineer Intern",
@@ -26094,6 +26197,86 @@
    "deadline_passed": false
   },
   {
+   "id": "a52f9a85eb0c",
+   "company": "NetApp",
+   "title": "Software Engineer Intern - Cloud",
+   "locations": [
+    "Morrisville, NC",
+    "San Jose, CA"
+   ],
+   "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-13",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-14T06:23:36.511629+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "3892e380ea9c",
+   "company": "NetApp",
+   "title": "Software Engineer Intern - Systems",
+   "locations": [
+    "Morrisville, NC",
+    "San Jose, CA"
+   ],
+   "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-11-13",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-14T06:23:36.511629+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "c975e1661684",
    "company": "Cintas",
    "title": "OT Software Engineer Intern, IT",
@@ -26199,41 +26382,6 @@
    "deadline_passed": false
   },
   {
-   "id": "f87eb73451e5",
-   "company": "HP Inc.",
-   "title": "Software and Engineering Intern, Imaging and Print",
-   "locations": [
-    "Corvallis, OR"
-   ],
-   "url": "https://go.vansh.nyc/1RJ",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-13",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-04T13:26:22.019451+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "f47cac0f2538",
    "company": "Medpace",
    "title": "Software Development Co-op",
@@ -26300,7 +26448,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -27896,7 +28044,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -28860,7 +29008,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -29500,16 +29648,25 @@
    "company": "Western Digital",
    "title": "Software Engineering Intern",
    "locations": [
-    "San Jose, CA"
+    "Fremont, CA",
+    "Rochester, MN",
+    "San Jose, CA",
+    "Irvine, CA",
+    "Colorado Springs, CO",
+    "Longmont, CO"
    ],
-   "url": "https://go.vansh.nyc/1s8",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
    "sources": [
+    "simplify",
     "vansh"
    ],
    "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
    "date_posted": "2026-11-10",
    "deadline": null,
    "deadline_source": null,
@@ -30333,41 +30490,6 @@
    "deadline_passed": false
   },
   {
-   "id": "6ec829efc132",
-   "company": "Microsoft",
-   "title": "Research Intern - AI & Human Systems",
-   "locations": [
-    "New York City, NY"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-   "sources": [
-    "speedyapply:ai"
-   ],
-   "role": "QR",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-08",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Microsoft",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$52/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-11-08T17:55:57.883646+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "5f6125bc0d62",
    "company": "UMG Contingent Worker Company",
    "title": "Data Engineer Co-op",
@@ -30437,6 +30559,41 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "6ec829efc132",
+   "company": "Microsoft",
+   "title": "Research Intern - AI & Human Systems",
+   "locations": [
+    "New York City, NY"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
+   "sources": [
+    "speedyapply:ai"
+   ],
+   "role": "QR",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-07",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Microsoft",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$52/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-11-08T17:55:57.883646+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -34028,41 +34185,6 @@
    "deadline_passed": false
   },
   {
-   "id": "b43176509060",
-   "company": "Inmar Intelligence",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "Winston Salem, NC"
-   ],
-   "url": "https://go.vansh.nyc/1d2",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-03",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "8b0cc802c870",
    "company": "Insulet Corporation",
    "title": "Embedded Software Test Engineering Co-op",
@@ -34482,41 +34604,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "2d85c06d89b6",
-   "company": "Atoms",
-   "title": "Robotics Software Engineer Intern",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "url": "https://go.vansh.nyc/1qg",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-03",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-10T19:44:12.059571+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -35345,6 +35432,41 @@
    "deadline_passed": false
   },
   {
+   "id": "d6bcfe7277ae",
+   "company": "Tesla",
+   "title": "Software Developer Intern, Integration Tools",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://go.vansh.nyc/1ah",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-02",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "f4277e7f69fd",
    "company": "Tesla",
    "title": "Software Integration Engineer Intern, SI Platforms",
@@ -35412,6 +35534,41 @@
    "note": null,
    "first_seen": "2026-11-18T07:29:35.078039+00:00",
    "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "d10ce3fd6973",
+   "company": "Tesla",
+   "title": "Mobile Application Software Engineer Intern, Energy Engineering",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://go.vansh.nyc/1an",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-02",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -35691,7 +35848,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -35726,7 +35883,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -35832,6 +35989,41 @@
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
    "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "a677caddc2f6",
+   "company": "Tesla",
+   "title": "Embedded Software Engineer Intern, Optimus",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://go.vansh.nyc/1aK",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-11-02",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T05:53:13.318546+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -36286,7 +36478,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -36427,111 +36619,6 @@
    "note": null,
    "first_seen": "2026-11-12T19:54:37.129755+00:00",
    "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "d6bcfe7277ae",
-   "company": "Tesla",
-   "title": "Software Developer Intern, Integration Tools",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://go.vansh.nyc/1ah",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-02",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "d10ce3fd6973",
-   "company": "Tesla",
-   "title": "Mobile Application Software Engineer Intern, Energy Engineering",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://go.vansh.nyc/1an",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-02",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "a677caddc2f6",
-   "company": "Tesla",
-   "title": "Embedded Software Engineer Intern, Optimus",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://go.vansh.nyc/1aK",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-11-02",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-12-17T05:53:13.318546+00:00",
-   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -39024,6 +39111,47 @@
    "deadline_passed": false
   },
   {
+   "id": "f7ded317c356",
+   "company": "NVIDIA",
+   "title": "Compiler Software Engineering Intern - Summer 2027",
+   "locations": [
+    "US, WA, Redmond",
+    "Redmond, WA"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
+   "sources": [
+    "simplify",
+    "speedyapply:swe",
+    "workday:nvidia"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-29",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "NVIDIA",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$62/hr",
+   "note": null,
+   "first_seen": "2026-10-30T05:50:22.477350+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "de7d5abfea24",
    "company": "KLA",
    "title": "Software Engineer Intern",
@@ -39171,45 +39299,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "54d52f72c090",
-   "company": "NVIDIA",
-   "title": "Compiler Software Engineer Intern",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
-   "sources": [
-    "simplify",
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-10-29",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "NVIDIA",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$62/hr",
-   "note": null,
-   "first_seen": "2026-10-30T05:50:22.477350+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -42157,157 +42246,6 @@
    "deadline_passed": false
   },
   {
-   "id": "b94ad5bf96ef",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Vehicle Controls - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-24",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "5e5828c5b475",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Connected Systems - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-24",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "871ba082ba51",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027",
-   "locations": [
-    "Palo Alto, CA",
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160",
-   "sources": [
-    "simplify",
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-10-24",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$51/hr",
-   "note": "1 more location(s) on the posting",
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "687d05e92c1d",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Embedded Platforms - Summer 2027",
-   "locations": [
-    "Palo Alto, CA",
-    "Champaign, IL",
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
-   "sources": [
-    "simplify",
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-10-24",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$51/hr",
-   "note": "2 more location(s) on the posting",
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "032821176e9a",
    "company": "Microsoft",
    "title": "Research Intern - Algorithms Group: Theory",
@@ -42409,45 +42347,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "9dfdd5d8d064",
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10587999/apply",
-   "sources": [
-    "simplify",
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-10-24",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Amazon",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$53/hr",
-   "note": null,
-   "first_seen": "2026-10-25T16:20:40.950174+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -42978,6 +42877,167 @@
    "deadline_passed": false
   },
   {
+   "id": "5e5828c5b475",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Connected Systems - Summer 2027",
+   "locations": [
+    "Palo Alto, CA",
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "b94ad5bf96ef",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Vehicle Controls - Summer 2027",
+   "locations": [
+    "Palo Alto, CA",
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "687d05e92c1d",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Embedded Platforms - Summer 2027",
+   "locations": [
+    "Palo Alto, CA",
+    "Champaign, IL",
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": "2 more location(s) on the posting",
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "871ba082ba51",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027",
+   "locations": [
+    "Palo Alto, CA",
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": "1 more location(s) on the posting",
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "32e67b1b558b",
    "company": "CVS Health",
    "title": "Software Engineering Intern, Data & Intelligence",
@@ -43263,6 +43323,45 @@
    "pay": "$53/hr",
    "note": null,
    "first_seen": "2026-10-23T04:50:22.633007+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "9dfdd5d8d064",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Amazon Leo - Summer 2027 - USA",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10587999/apply",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-10-23",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Amazon",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$53/hr",
+   "note": null,
+   "first_seen": "2026-10-25T16:20:40.950174+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -43899,7 +43998,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -45236,7 +45335,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -46407,41 +46506,6 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
-   "deadline_passed": false
-  },
-  {
-   "id": "3854078b2090",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33801/job",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "QR",
-   "term": "Spring 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-16",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-11T19:36:32.575505+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -46835,6 +46899,41 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-05T19:57:17.010125+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "3854078b2090",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33801/job",
+   "sources": [
+    "speedyapply:swe"
+   ],
+   "role": "QR",
+   "term": "Spring 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-10-15",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-11T19:36:32.575505+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -48757,114 +48856,6 @@
    "deadline_passed": false
   },
   {
-   "id": "bd1c3af1e408",
-   "company": "Rivian",
-   "title": "Controls - Automation & Embedded Software - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34310/job",
-   "sources": [
-    "speedyapply:swe",
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-10",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "f62bf5ecc5d4",
-   "company": "Rivian",
-   "title": "Software Engineering - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34303/job",
-   "sources": [
-    "speedyapply:swe",
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-10",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "d301be6b35b6",
-   "company": "Rivian",
-   "title": "Computer Vision Software - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34315/job",
-   "sources": [
-    "speedyapply:swe",
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-10",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "54050cc46428",
    "company": "Aptiv",
    "title": "Compiler Intern - Compiler Team",
@@ -49495,6 +49486,114 @@
    "deadline_passed": false
   },
   {
+   "id": "bd1c3af1e408",
+   "company": "Rivian",
+   "title": "Controls - Automation & Embedded Software - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34310/job",
+   "sources": [
+    "speedyapply:swe",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-10-09",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "f62bf5ecc5d4",
+   "company": "Rivian",
+   "title": "Software Engineering - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34303/job",
+   "sources": [
+    "speedyapply:swe",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-10-09",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "d301be6b35b6",
+   "company": "Rivian",
+   "title": "Computer Vision Software - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34315/job",
+   "sources": [
+    "speedyapply:swe",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-10-09",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "40d4c5e484a9",
    "company": "Amazon",
    "title": "Business Analyst Intern",
@@ -49983,41 +50082,6 @@
    "deadline_passed": false
   },
   {
-   "id": "d7b92d0c9d95",
-   "company": "SoloPulse",
-   "title": "Software Engineer Co-op",
-   "locations": [
-    "Peachtree Corners, GA"
-   ],
-   "url": "https://go.vansh.nyc/1nw",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-10-08",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "d931e6292f37",
    "company": "General Motors",
    "title": "Autonomous Driving Software Engineer Intern",
@@ -50050,6 +50114,41 @@
    "note": null,
    "first_seen": "2026-12-17T05:53:13.318546+00:00",
    "is_new": true,
+   "deadline_passed": false
+  },
+  {
+   "id": "d7b92d0c9d95",
+   "company": "SoloPulse",
+   "title": "Software Engineer Co-op",
+   "locations": [
+    "Peachtree Corners, GA"
+   ],
+   "url": "https://go.vansh.nyc/1nw",
+   "sources": [
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-10-08",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -52778,27 +52877,20 @@
    "deadline_passed": false
   },
   {
-   "id": "0cc260081cc5",
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA",
+   "id": "695c946a3050",
+   "company": "Beta Technologies",
+   "title": "Software – Controls & Autonomy Intern",
    "locations": [
-    "Seattle, WA",
-    "United States"
+    "South Burlington, VT"
    ],
-   "url": "https://www.amazon.jobs/jobs/10567914/apply",
+   "url": "https://job-boards.greenhouse.io/summer2027/jobs/4399941009",
    "sources": [
-    "simplify",
-    "speedyapply:swe"
+    "simplify"
    ],
    "role": "SWE",
    "term": "Summer 2027",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "MBA",
-    "PhD"
-   ],
-   "level": "undergrad",
+   "degrees": [],
+   "level": "unknown",
    "date_posted": "2026-09-30",
    "deadline": null,
    "deadline_source": null,
@@ -52809,14 +52901,14 @@
    "eligibility": null,
    "audience": [],
    "seeded": false,
-   "watch": "Amazon",
-   "watch_group": "tech",
+   "watch": null,
+   "watch_group": null,
    "us": "US",
    "sponsorship": "Other",
-   "pay": "$53/hr",
+   "pay": null,
    "note": null,
-   "first_seen": "2026-10-03T16:18:28.572417+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -53225,6 +53317,48 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "0cc260081cc5",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA",
+   "locations": [
+    "Seattle, WA",
+    "United States"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10567914/apply",
+   "sources": [
+    "simplify",
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "MBA",
+    "PhD"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-09-29",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Amazon",
+   "watch_group": "tech",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": "$53/hr",
+   "note": null,
+   "first_seen": "2026-10-03T16:18:28.572417+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -53676,41 +53810,6 @@
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
    "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "6cc2b881b967",
-   "company": "Ramp",
-   "title": "Software Engineering Intern - iOS",
-   "locations": [
-    "New York City, NY"
-   ],
-   "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-09-25",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$60/hr",
-   "note": null,
-   "first_seen": "2026-12-16T21:04:33.253857+00:00",
-   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -54686,76 +54785,6 @@
    "deadline_passed": false
   },
   {
-   "id": "09bf42c78eab",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op",
-   "locations": [
-    "Plymouth, MI"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33804/job",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Spring 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-09-23",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-11T19:36:32.575505+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "eb5f564c216c",
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33746/job",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Spring 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-09-23",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$51/hr",
-   "note": null,
-   "first_seen": "2026-11-11T19:36:32.575505+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "0ad7313271f2",
    "company": "Insulet Corporation",
    "title": "DevOps Engineer Intern",
@@ -55159,6 +55188,76 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "09bf42c78eab",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op",
+   "locations": [
+    "Plymouth, MI"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33804/job",
+   "sources": [
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Spring 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-09-22",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-11T19:36:32.575505+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "eb5f564c216c",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33746/job",
+   "sources": [
+    "speedyapply:swe"
+   ],
+   "role": "SWE",
+   "term": "Spring 2027",
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": "2026-09-22",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": null,
+   "pay": "$51/hr",
+   "note": null,
+   "first_seen": "2026-11-11T19:36:32.575505+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -55823,6 +55922,44 @@
    "deadline_passed": false
   },
   {
+   "id": "b145b02dd412",
+   "company": "Qualcomm",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720740529",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-09-18",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "399f8a1215ea",
    "company": "Amazon",
    "title": "Software Development Engineer Intern - Summer",
@@ -55874,43 +56011,6 @@
    ],
    "role": "Other",
    "term": "Spring 2027",
-   "degrees": [
-    "Bachelor's"
-   ],
-   "level": "undergrad",
-   "date_posted": "2026-09-17",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "992fd1749aed",
-   "company": "Smith+Nephew",
-   "title": "Robotics Software Engineer Intern",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482",
-   "sources": [
-    "simplify"
-   ],
-   "role": "SWE",
-   "term": "Summer 2027",
    "degrees": [
     "Bachelor's"
    ],
@@ -56959,6 +57059,45 @@
    "deadline_passed": false
   },
   {
+   "id": "b43176509060",
+   "company": "Inmar Intelligence",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "Winston-Salem, NC"
+   ],
+   "url": "https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-09-15",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "e32a7801fe23",
    "company": "F&G",
    "title": "IT Software Engineer Intern",
@@ -57065,7 +57204,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -57518,6 +57657,45 @@
    "deadline_passed": false
   },
   {
+   "id": "0be139714927",
+   "company": "NCR Atleos",
+   "title": "Technology Intern",
+   "locations": [
+    "Frisco, TX",
+    "Atlanta, GA"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Technology-Intern_R1154684",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-09-14",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "4629d640897b",
    "company": "Energy Transfer Partners",
    "title": "Commodity Trading Analyst Intern",
@@ -57719,6 +57897,7 @@
    ],
    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733133005",
    "sources": [
+    "agentreach:web",
     "greenhouse:dvtrading",
     "simplify"
    ],
@@ -60291,7 +60470,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -61099,7 +61278,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -63532,11 +63711,49 @@
    "deadline_passed": false
   },
   {
-   "id": "9d2a33692d61",
+   "id": "f87eb73451e5",
+   "company": "HP Inc.",
+   "title": "Software and Engineering Intern - Imaging and Print",
+   "locations": [
+    "Corvallis, OR"
+   ],
+   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-08-28",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-04T13:26:22.019451+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "d5bedccce2f2",
    "company": "BlockTech",
    "title": "Quantitative Researcher | Internship | Summer '27",
    "locations": [],
-   "url": "https://jobs.ashbyhq.com/blocktech/bf4262c6-4bfc-4359-a983-1c01e95f7a3f/application",
+   "url": "https://jobs.ashbyhq.com/blocktech/bf4262c6-4bfc-4359-a983-1c01e95f7a3f",
    "sources": [
     "agentreach:web"
    ],
@@ -63560,8 +63777,8 @@
    "sponsorship": null,
    "pay": null,
    "note": null,
-   "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "first_seen": "2026-11-24T09:54:53.872894+00:00",
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -65004,6 +65221,46 @@
    "deadline_passed": false
   },
   {
+   "id": "2d85c06d89b6",
+   "company": "Atoms",
+   "title": "Robotics Software Engineer Intern",
+   "locations": [
+    "LA",
+    "Pittsburgh, PA"
+   ],
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8695475002",
+   "sources": [
+    "simplify",
+    "vansh"
+   ],
+   "role": "SWE",
+   "term": "Fall 2026",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-08-24",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-11-10T19:44:12.059571+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "fbd8e85235ae",
    "company": "TikTok",
    "title": "Software Engineer Intern",
@@ -65430,6 +65687,45 @@
    "deadline_passed": false
   },
   {
+   "id": "2a7c2cbe99d0",
+   "company": "HP Inc.",
+   "title": "Software Intern",
+   "locations": [
+    "Austin, TX",
+    "Spring, TX",
+    "Fort Collins, CO"
+   ],
+   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1",
+   "sources": [
+    "simplify"
+   ],
+   "role": "SWE",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-08-21",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": null,
+   "watch_group": null,
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "87a4113185e9",
    "company": "TikTok",
    "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
@@ -65552,8 +65848,7 @@
    ],
    "url": "https://lifeattiktok.com/search/7675517686256863541",
    "sources": [
-    "simplify",
-    "speedyapply:swe"
+    "simplify"
    ],
    "role": "SWE",
    "term": "Summer 2027",
@@ -65576,7 +65871,7 @@
    "watch_group": null,
    "us": "US",
    "sponsorship": "Other",
-   "pay": "$60/hr",
+   "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
    "is_new": false,
@@ -65694,41 +65989,6 @@
    "deadline_passed": false
   },
   {
-   "id": "e910eff8a97f",
-   "company": "NVIDIA",
-   "title": "NVIDIA Spring 2027 Internships: Developer and Performance Technology",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499",
-   "sources": [
-    "speedyapply:swe"
-   ],
-   "role": "SWE",
-   "term": "Spring 2027",
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-08-20",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "NVIDIA",
-   "watch_group": "tech",
-   "us": "US",
-   "sponsorship": null,
-   "pay": "$62/hr",
-   "note": null,
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "85fec847e81f",
    "company": "Jane Street",
    "title": "NY FTTP 2027",
@@ -65773,7 +66033,6 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
    "sources": [
     "simplify",
-    "speedyapply:swe",
     "vansh"
    ],
    "role": "SWE",
@@ -65798,7 +66057,7 @@
    "watch_group": "tech",
    "us": "US",
    "sponsorship": "Other",
-   "pay": "$62/hr",
+   "pay": null,
    "note": null,
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
@@ -65813,8 +66072,7 @@
    ],
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1",
    "sources": [
-    "simplify",
-    "speedyapply:ai"
+    "simplify"
    ],
    "role": "ML",
    "term": "Fall 2026",
@@ -65838,7 +66096,7 @@
    "watch_group": "tech",
    "us": "US",
    "sponsorship": "Other",
-   "pay": "$62/hr",
+   "pay": null,
    "note": null,
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
@@ -65855,7 +66113,6 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
    "sources": [
     "simplify",
-    "speedyapply:swe",
     "vansh"
    ],
    "role": "SWE",
@@ -65880,7 +66137,7 @@
    "watch_group": "tech",
    "us": "US",
    "sponsorship": "Other",
-   "pay": "$62/hr",
+   "pay": null,
    "note": null,
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
@@ -65994,7 +66251,7 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
@@ -67787,28 +68044,28 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-12-15T10:05:14.575078+00:00",
-   "is_new": true,
+   "is_new": false,
    "deadline_passed": false
   },
   {
-   "id": "b05c18d2f356",
-   "company": "Citadel",
-   "title": "Sector Data Scientist Intern",
+   "id": "3081d7264a4f",
+   "company": "HP Inc.",
+   "title": "Enterprise Operations Software Intern",
    "locations": [
-    "NYC"
+    "Spring, TX"
    ],
-   "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2",
    "sources": [
-    "page:Citadel",
     "simplify"
    ],
-   "role": "ML",
+   "role": "SWE",
    "term": "Summer 2027",
    "degrees": [
-    "Bachelor's"
+    "Bachelor's",
+    "Master's"
    ],
    "level": "undergrad",
-   "date_posted": "2026-08-10",
+   "date_posted": "2026-08-11",
    "deadline": null,
    "deadline_source": null,
    "kind": "internship",
@@ -67818,14 +68075,14 @@
    "eligibility": null,
    "audience": [],
    "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
+   "watch": null,
+   "watch_group": null,
    "us": "US",
    "sponsorship": "Other",
    "pay": null,
    "note": null,
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -68127,6 +68384,43 @@
    "pay": null,
    "note": null,
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "b05c18d2f356",
+   "company": "Citadel",
+   "title": "Sector Data Scientist Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+   "sources": [
+    "simplify"
+   ],
+   "role": "ML",
+   "term": "Summer 2027",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-08-10",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Citadel",
+   "watch_group": "quant",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -69880,41 +70174,6 @@
     "vansh"
    ],
    "role": "ML",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": "2026-08-04",
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "internship",
-   "status": "open",
-   "event_type": null,
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": null,
-   "watch_group": null,
-   "us": "US",
-   "sponsorship": "Other",
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "57fedd8664cd",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Social Friending",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://go.vansh.nyc/6i",
-   "sources": [
-    "vansh"
-   ],
-   "role": "SWE",
    "term": null,
    "degrees": [],
    "level": "unknown",
@@ -73945,6 +74204,43 @@
    "deadline_passed": false
   },
   {
+   "id": "66e6efd7d7be",
+   "company": "Citadel",
+   "title": "Quantitative Trader: Equity Quantitative Research Intern",
+   "locations": [
+    "NYC"
+   ],
+   "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/",
+   "sources": [
+    "simplify"
+   ],
+   "role": "QR",
+   "term": "Fall 2026",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "level": "undergrad",
+   "date_posted": "2026-07-07",
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "Citadel",
+   "watch_group": "quant",
+   "us": "US",
+   "sponsorship": "Other",
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-08-24T00:29:38.503968+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
    "id": "c8be0d08c2ef",
    "company": "Jane Street",
    "title": "Trading Desk Operations Engineer",
@@ -76133,9 +76429,8 @@
     "New York",
     "London"
    ],
-   "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/",
+   "url": "https://www.citadel.com/careers/programs-and-events/",
    "sources": [
-    "events:Citadel",
     "events:seed",
     "underclassmen:jgcl"
    ],
@@ -76767,15 +77062,17 @@
    "deadline_passed": false
   },
   {
-   "id": "1cfac5c3c5dd",
-   "company": "Citadel",
-   "title": "Operations Analyst - Intern (US) Greenwich, New York Apply Now",
-   "locations": [],
-   "url": "https://www.citadel.com/careers/details/operations-analyst-intern-us/",
-   "sources": [
-    "page:Citadel"
+   "id": "c33f3226c138",
+   "company": "NVIDIA",
+   "title": "Mixed Signal Design Engineer (RDSS intern)",
+   "locations": [
+    "2 Locations"
    ],
-   "role": "Other",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-intern-_JR2030202",
+   "sources": [
+    "workday:nvidia"
+   ],
+   "role": "SWE",
    "term": null,
    "degrees": [],
    "level": "unknown",
@@ -76789,26 +77086,28 @@
    "eligibility": null,
    "audience": [],
    "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
+   "watch": "NVIDIA",
+   "watch_group": "tech",
    "us": "unknown",
    "sponsorship": null,
    "pay": null,
    "note": null,
-   "first_seen": "2026-11-17T07:55:29.593865+00:00",
+   "first_seen": "2026-12-08T02:00:11.383864+00:00",
    "is_new": false,
    "deadline_passed": false
   },
   {
-   "id": "2394ef31656d",
-   "company": "Citadel",
-   "title": "Investment & Trading - Intern (Europe) Amsterdam, London, Paris Apply Now",
-   "locations": [],
-   "url": "https://www.citadel.com/careers/details/investment-trading-intern-europe/",
-   "sources": [
-    "page:Citadel"
+   "id": "6c798d3a2557",
+   "company": "NVIDIA",
+   "title": "Mixed Signal Design Engineer (RDSS Intern)",
+   "locations": [
+    "2 Locations"
    ],
-   "role": "QT",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031204",
+   "sources": [
+    "workday:nvidia"
+   ],
+   "role": "SWE",
    "term": null,
    "degrees": [],
    "level": "unknown",
@@ -76822,26 +77121,28 @@
    "eligibility": null,
    "audience": [],
    "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
+   "watch": "NVIDIA",
+   "watch_group": "tech",
    "us": "unknown",
    "sponsorship": null,
    "pay": null,
    "note": null,
-   "first_seen": "2026-11-17T07:55:29.593865+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
-   "id": "f4ee4c6076d3",
-   "company": "Citadel",
-   "title": "Sector Data Analyst - Intern (Europe) London Apply Now",
-   "locations": [],
-   "url": "https://www.citadel.com/careers/details/sector-data-analyst-intern-europe/",
-   "sources": [
-    "page:Citadel"
+   "id": "cfb69d0870ad",
+   "company": "NVIDIA",
+   "title": "Mixed Signal Design Engineer (RDSS Intern)",
+   "locations": [
+    "2 Locations"
    ],
-   "role": "Other",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027",
+   "sources": [
+    "workday:nvidia"
+   ],
+   "role": "SWE",
    "term": null,
    "degrees": [],
    "level": "unknown",
@@ -76855,14 +77156,14 @@
    "eligibility": null,
    "audience": [],
    "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
+   "watch": "NVIDIA",
+   "watch_group": "tech",
    "us": "unknown",
    "sponsorship": null,
    "pay": null,
    "note": null,
-   "first_seen": "2026-11-01T06:06:04.031929+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
    "deadline_passed": false
   },
   {
@@ -78397,6 +78698,41 @@
    "deadline_passed": false
   },
   {
+   "id": "2ecddcd9b82e",
+   "company": "NVIDIA",
+   "title": "Signal and Power Integrity Engineer (RDSS Intern)",
+   "locations": [
+    "2 Locations"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Signal-and-Power-Integrity-Engineer--RDSS-Intern-_JR2030717",
+   "sources": [
+    "workday:nvidia"
+   ],
+   "role": "SWE",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": null,
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "internship",
+   "status": "open",
+   "event_type": null,
+   "when": null,
+   "eligibility": null,
+   "audience": [],
+   "seeded": false,
+   "watch": "NVIDIA",
+   "watch_group": "tech",
+   "us": "unknown",
+   "sponsorship": null,
+   "pay": null,
+   "note": null,
+   "first_seen": "2026-12-17T17:55:33.818205+00:00",
+   "is_new": true,
+   "deadline_passed": false
+  },
+  {
    "id": "32c4f332e606",
    "company": "Anthropic",
    "title": "Claude Campus Program — Builder Club leads & Campus Ambassadors",
@@ -78725,9 +79061,8 @@
    "company": "Citadel",
    "title": "Terminal (Correlation One coding competition)",
    "locations": [],
-   "url": "https://www.citadel.com/careers/programs-and-events/terminal/",
+   "url": "https://www.citadel.com/careers/programs-and-events/",
    "sources": [
-    "events:Citadel",
     "events:seed"
    ],
    "role": "Other",
@@ -78745,7 +79080,7 @@
    "audience": [
     "any undergrad"
    ],
-   "seeded": false,
+   "seeded": true,
    "watch": "Citadel",
    "watch_group": "quant",
    "us": "unknown",
@@ -79006,9 +79341,8 @@
    "company": "Citadel Securities",
    "title": "Ignite Women's Trading Program",
    "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/ignite-womens-trading-program/",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/",
    "sources": [
-    "events:Citadel Securities",
     "events:seed"
    ],
    "role": "QT",
@@ -79027,7 +79361,7 @@
     "first/second-years",
     "women+"
    ],
-   "seeded": false,
+   "seeded": true,
    "watch": "Citadel Securities",
    "watch_group": "quant",
    "us": "unknown",
@@ -79043,9 +79377,8 @@
    "company": "Citadel Securities",
    "title": "Discover Citadel Securities",
    "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/",
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/",
    "sources": [
-    "events:Citadel Securities",
     "events:seed"
    ],
    "role": "Other",
@@ -79063,7 +79396,7 @@
    "audience": [
     "first/second-years"
    ],
-   "seeded": false,
+   "seeded": true,
    "watch": "Citadel Securities",
    "watch_group": "quant",
    "us": "unknown",
@@ -79489,6 +79822,41 @@
    "sponsorship": null,
    "pay": null,
    "note": "One-week virtual research exposure program listed on Google Research's student page.",
+   "first_seen": "2026-08-24T00:29:38.503968+00:00",
+   "is_new": false,
+   "deadline_passed": false
+  },
+  {
+   "id": "aab70bb0290d",
+   "company": "Citadel Securities",
+   "title": "Datathons",
+   "locations": [],
+   "url": "https://www.citadelsecurities.com/careers/programs-and-events/datathons/",
+   "sources": [
+    "events:seed"
+   ],
+   "role": "Other",
+   "term": null,
+   "degrees": [],
+   "level": "unknown",
+   "date_posted": null,
+   "deadline": null,
+   "deadline_source": null,
+   "kind": "event",
+   "status": "open",
+   "event_type": "datathon",
+   "when": null,
+   "eligibility": "undergrads at US/Canada universities graduating Dec 2026 – Jun 2028",
+   "audience": [
+    "any undergrad"
+   ],
+   "seeded": true,
+   "watch": "Citadel Securities",
+   "watch_group": "quant",
+   "us": "unknown",
+   "sponsorship": null,
+   "pay": null,
+   "note": "Same Correlation One series as Citadel's; compete for prizes and an interview.",
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
    "deadline_passed": false
@@ -80054,39 +80422,6 @@
    "deadline_passed": false
   },
   {
-   "id": "3b9e2514f1e7",
-   "company": "Citadel Securities",
-   "title": "Citadel Securities Spark",
-   "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/",
-   "sources": [
-    "events:Citadel Securities"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "event",
-   "status": "open",
-   "event_type": "program",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel Securities",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-11-10T02:53:43.815975+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
    "id": "0f3b5a0a1e17",
    "company": "Microsoft",
    "title": "Finance rotation program",
@@ -80334,7 +80669,6 @@
    "locations": [],
    "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
    "sources": [
-    "events:Citadel",
     "events:seed",
     "underclassmen:luisae",
     "underclassmen:zapply"
@@ -80426,7 +80760,7 @@
    "us": "unknown",
    "sponsorship": null,
    "pay": null,
-   "note": "Featured story",
+   "note": null,
    "first_seen": "2026-12-16T21:04:33.253857+00:00",
    "is_new": true,
    "deadline_passed": false
@@ -80633,108 +80967,6 @@
    "pay": null,
    "note": "Our Microsoft Finance Rotation Program (FRP) is a two-year program comprised of four, 6-month rotations, split across core finance functions. Kick-start your career in finance with a rotation in corporate functions, production/engineering finance, sales finance and more. https://",
    "first_seen": "2026-11-08T04:02:57.244407+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "aab70bb0290d",
-   "company": "Citadel Securities",
-   "title": "Datathons",
-   "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/datathons/",
-   "sources": [
-    "events:Citadel Securities",
-    "events:seed"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "event",
-   "status": "open",
-   "event_type": "datathon",
-   "when": null,
-   "eligibility": "undergrads at US/Canada universities graduating Dec 2026 – Jun 2028",
-   "audience": [
-    "any undergrad"
-   ],
-   "seeded": false,
-   "watch": "Citadel Securities",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": "Same Correlation One series as Citadel's; compete for prizes and an interview.",
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "67b5e58739c8",
-   "company": "Citadel",
-   "title": "Datathon",
-   "locations": [],
-   "url": "https://www.citadel.com/careers/programs-and-events/datathons/",
-   "sources": [
-    "events:Citadel"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "event",
-   "status": "open",
-   "event_type": "datathon",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
-   "deadline_passed": false
-  },
-  {
-   "id": "4541cd632ba6",
-   "company": "Citadel Securities",
-   "title": "Terminal",
-   "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/terminal/",
-   "sources": [
-    "events:Citadel Securities"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "unknown",
-   "date_posted": null,
-   "deadline": null,
-   "deadline_source": null,
-   "kind": "event",
-   "status": "open",
-   "event_type": "program",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel Securities",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
    "deadline_passed": false
   },
@@ -81119,9 +81351,8 @@
    "company": "Citadel",
    "title": "Conference Travel Grant",
    "locations": [],
-   "url": "https://www.citadel.com/careers/programs-and-events/conference-travel-grant/",
+   "url": "https://www.citadel.com/careers/programs-and-events/",
    "sources": [
-    "events:Citadel",
     "events:seed"
    ],
    "role": "Other",
@@ -81139,46 +81370,13 @@
    "audience": [
     "any undergrad"
    ],
-   "seeded": false,
+   "seeded": true,
    "watch": "Citadel",
    "watch_group": "quant",
    "us": "unknown",
    "sponsorship": null,
    "pay": null,
    "note": "Grant to support rising STEM talent attending conferences.",
-   "first_seen": "2026-08-24T00:29:38.503968+00:00",
-   "is_new": false,
-   "deadline_passed": true
-  },
-  {
-   "id": "205d3a4b938f",
-   "company": "Citadel Securities",
-   "title": "Conference Travel Grant",
-   "locations": [],
-   "url": "https://www.citadelsecurities.com/careers/programs-and-events/conference-travel-grant/",
-   "sources": [
-    "events:Citadel Securities"
-   ],
-   "role": "Other",
-   "term": null,
-   "degrees": [],
-   "level": "phd",
-   "date_posted": null,
-   "deadline": "2026-10-05",
-   "deadline_source": "posting",
-   "kind": "event",
-   "status": "open",
-   "event_type": "scholarship",
-   "when": null,
-   "eligibility": null,
-   "audience": [],
-   "seeded": false,
-   "watch": "Citadel Securities",
-   "watch_group": "quant",
-   "us": "unknown",
-   "sponsorship": null,
-   "pay": null,
-   "note": null,
    "first_seen": "2026-08-24T00:29:38.503968+00:00",
    "is_new": false,
    "deadline_passed": true
